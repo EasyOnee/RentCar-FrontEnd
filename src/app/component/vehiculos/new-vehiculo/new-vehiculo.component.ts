@@ -249,7 +249,7 @@ export class NewVehiculoComponent implements OnInit {
     }
   
     formData.append('agente_id', this.auth.user.id);
-
+    console.log('FormData to be sent: ', formData);
     this.crud.save("vehiculos", formData).subscribe((response) => {
       this.loading = false;
       this.fun.presentAlert(response.message);

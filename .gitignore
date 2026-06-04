@@ -48,3 +48,6 @@ firebase.json
 .firebaserc
 package-lock.json
 .env
+node_modules/
+dist/
+Rentauto-Desktop/
